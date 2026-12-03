@@ -11,6 +11,7 @@ h1 { margin: 0; font-family: Georgia, serif; font-size: clamp(28px, 4vw, 48px); 
 .status { margin-top: 4px; padding: 8px 12px; border: 1px solid #ffffff2c; border-radius: 99px; color: #f5c883; background: #06101899; font-size: 12px; }
 .panel { position: absolute; z-index: 2; top: 150px; left: 24px; width: 210px; padding: 18px; border: 1px solid #ffffff22; border-radius: 16px; background: #071018cc; backdrop-filter: blur(12px); box-shadow: 0 18px 60px #0006; }
 .panel h2 { margin: 0 0 12px; font-size: 15px; font-weight: 600; }
+.section-link { display: block; margin-top: 12px; color: #f3c17c; font-size: 13px; }
 .panel label { display: block; margin: 10px 0; color: #e9dfd5; font-size: 13px; cursor: pointer; }
 .panel input { accent-color: #d98945; margin-right: 8px; }
 button { width: 100%; margin-top: 12px; padding: 10px; border: 0; border-radius: 10px; color: #24150c; background: #e7a15c; font-weight: 700; cursor: pointer; }

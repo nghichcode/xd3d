@@ -27,6 +27,7 @@ Lệnh này tạo:
 
 - `blender/vietnamese_temple.blend`
 - `web/public/model/temple.glb`
+- `web/mat-cat-A-D.svg`, lát cắt ngang qua vì chính lấy từ hình học Blender. Mở từ liên kết trong bảng Hiển thị.
 
 File GLB đã có sẵn. Viewer tải trực tiếp mô hình này và dùng thuộc tính
 `part` từ Blender để bật/tắt từng nhóm. Trên macOS có thể gọi Blender bằng
@@ -38,4 +39,4 @@ File GLB đã có sẵn. Viewer tải trực tiếp mô hình này và dùng thu
 - Chuột trái: xoay.
 - Cuộn: zoom.
 - Chuột phải: pan.
-- Panel bên trái: bật/tắt các nhóm nền, kết cấu, mái, cửa và hoa văn.
+- Trong bảng Hiển thị, bật/tắt riêng tường, cột, xà và vì kèo, mái, cửa, hoa văn hoặc nền và bậc. Chân tảng và đấu cột đi cùng thân cột.
